@@ -1,1 +1,1 @@
-Welcome to the wiki of Microbench Suite PPN project!
+Welcome to the wiki of the Microbenchmark Suite PPN project!
