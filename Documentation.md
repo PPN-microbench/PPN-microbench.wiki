@@ -6,7 +6,7 @@ Here's the list of available documentation !
 
 ### Driver
 
-Currently no doc
+* Currently no doc
 
 ## Benchmarks
 
@@ -18,26 +18,26 @@ Measurements of the CPU speed on each cores.
 
 ### Ops
 
-Currently no doc
+* Currently no doc
 
 ### Memory Latency
 
-Currently no doc
+* Currently no doc
 
 ### Core-to-core Latency
 
-Work in progress
+* Work in progress
 
 ## Report
 
 ### Python main
 
-Currently no doc
+* Currently no doc
 
 ### Benchmark template
 
-Currently no doc
+* Currently no doc
 
 ### Html and PDF output
 
-Currently no doc
+* Currently no doc
