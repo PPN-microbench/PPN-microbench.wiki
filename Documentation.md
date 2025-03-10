@@ -13,7 +13,8 @@ Currently no doc
 ### CPU Frequency
 
 Measurements of the CPU speed on each cores.
-Available [here](CPU-Frequency)
+
+* Available [here](CPU-Frequency)
 
 ### Ops
 
