@@ -10,7 +10,7 @@ Here's the list of available documentation !
 
 ### JSON
 
-* Currently no doc [create the page](JSON)
+* Available [here](JSON)
 
 ## Benchmarks
 
@@ -36,7 +36,7 @@ Measurements of the CPU speed on each cores.
 
 ### Python main
 
-* Currently no doc [create the page](Python-main)
+* Available [here](Python-main)
 
 ### Benchmark template
 
