@@ -26,7 +26,7 @@ Measurements of the CPU speed on each cores.
 
 ### Memory Latency
 
-* Currently no doc [create the page](Memory-latency)
+* Currently no doc [create the page](Memory-Latency)
 
 ### Core-to-core Latency
 
