@@ -1,6 +1,16 @@
 * [Home](Home)
 * [Documentation](Documentation)
-  * [CPU Frequency](CPU-Frequency)
+  * Main
+    * [Driver](Driver)
+    * [JSON](JSON)
+  * Benchmarks
+    * [CPU Frequency](CPU-Frequency)
+    * [Ops](Ops)
+    * [Memory Latency](Memory-Latency)
+  * Report
+    * [Main](Python-main)
+    * [Template](Template)
+    * [Html PDF](Html-PDF-Report)
 * [Progress Meeting Notes](Progress-Meeting-Notes)
   * [Wednesday 20 November 2024](Nov-20-2024)
   * [Sunday 5 January 2025](Jan-5-2025)
