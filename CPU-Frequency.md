@@ -8,7 +8,7 @@ All measurements are in gigahertz like the classical specifications of CPUs.
 
 Because the benchmarks are written in assembler, it detects the architectures to associate the right file.
 
-Here is the list of currently supported / unsupported architectures:
+Here is the list of currently supported / unsupported architectures :
 
 |Architecture    |Status     |
 |----------------|-----------|
@@ -43,7 +43,7 @@ The `CPU frequency` part of the JSON is a list of lists :
 - A main list contains sub-lists named "Core 1, Core 2, etc"
 - These sub-lists contains others sub-lists with 11 measures to have a mean and standard deviation for measurements accuracy.
 
-Example with a 4 cores CPU in `data` part of JSON (refer to the [JSON](JSON) page) :
+Example with a 4 cores CPU in `data` part of JSON (refer to the [JSON](JSON) page for a global JSON view) :
 
 ```json
 "name": "CPU Frequency",
