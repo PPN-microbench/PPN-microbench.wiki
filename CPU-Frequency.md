@@ -38,12 +38,12 @@ This is the function to read the list of results to send it as a json object to 
 
 ## JSON format
 
-The "CPU frequency" part of the JSON is a list of lists :
+The `CPU frequency` part of the JSON is a list of lists :
 
 - A main list contains sub-lists named "Core 1, Core 2, etc"
 - These sub-lists contains others sub-lists with 11 measures to have a mean and standard deviation for measurements accuracy.
 
-Example with a 4 cores CPU in "data"" part of JSON (refer to the [JSON](JSON) page) :
+Example with a 4 cores CPU in `data` part of JSON (refer to the [JSON](JSON) page) :
 
 ```json
 "name": "CPU Frequency",
