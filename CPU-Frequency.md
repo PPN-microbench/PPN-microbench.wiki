@@ -34,7 +34,7 @@ This is the main function. It affects the threads mapped in `context.cpp` and ru
 
 ### getJson()
 
-This is the function to read the list of results to send it as a json object to the benchmark driver.
+This is the function to read the list of results to send it as a JSON object to the benchmark driver.
 
 ## JSON format
 
