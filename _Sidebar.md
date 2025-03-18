@@ -7,6 +7,9 @@
     * [CPU Frequency](CPU-Frequency)
     * [Ops](Ops)
     * [Memory Latency](Memory-Latency)
+    * [Core-to-core Latency](Core-to-core-Latency)
+    * [Bandwith](Bandwith)
+    * [Matrix operations](Matrix)
   * Report
     * [Main](Python-main)
     * [Template](Template)
