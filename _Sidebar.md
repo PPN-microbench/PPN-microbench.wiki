@@ -9,7 +9,7 @@
     * [Memory Latency](Memory-Latency)
     * [Core-to-core Latency](Core-to-core-Latency)
     * [Bandwith](Bandwith)
-    * [Matrix operations](Matrix)
+    * [Matrix Operations](Matrix)
   * Report
     * [Main](Python-main)
     * [Template](Template)
