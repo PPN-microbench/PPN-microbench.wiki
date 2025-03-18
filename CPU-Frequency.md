@@ -30,7 +30,7 @@ Executebench is a function called only to start the measurement loop by calling 
 
 ### run()
 
-This is the main function. It affects the threads mapped in `context.cpp` and runs measurements on the different cores. After each measurement, it saves the result in a linearized list, while it is sent to the json.
+This is the main function. It affects the threads mapped in `context.cpp` and runs measurements on the different cores. After each measurement, it saves the result in a linearized list, while it is sent to the JSON.
 
 ### getJson()
 
