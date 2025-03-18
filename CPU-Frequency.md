@@ -24,11 +24,11 @@ We make sure that the adds are well dependent to avoid parallelization which wou
 
 ## Functions
 
-### ExecuteBench()
+### executeBench()
 
 Executebench is a function called only to start the measurement loop by calling the function corresponding to the CPU architecture.
 
-### Run()
+### run()
 
 This is the main function. It affects the threads mapped in `context.cpp` and runs measurements on the different cores. After each measurement, it saves the result in a linearized list, while it is sent to the json.
 
