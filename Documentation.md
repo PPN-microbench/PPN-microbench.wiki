@@ -30,7 +30,7 @@ Measurements of the CPU speed on each cores.
 
 ### Core-to-core Latency
 
-* Work in progress
+* Available [here](Core-to-core-Latency)
 
 ## Report
 
