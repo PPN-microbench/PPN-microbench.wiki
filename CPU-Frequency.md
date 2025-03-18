@@ -4,7 +4,7 @@ The CPU frequency benchmark measures the per-core speed of the processor(s).
 
 All measurements are in gigahertz like the classical specifications of CPUs.
 
-## Functioning
+## Functionning
 
 Because the benchmarks are written in assembler, it detects the architectures to associate the right file.
 
