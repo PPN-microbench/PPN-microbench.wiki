@@ -34,14 +34,4 @@ Measurements of the CPU speed on each cores.
 
 ## Report
 
-### Python main
-
-* Available [here](Python-main)
-
-### Benchmark template
-
-* Currently no doc [create the page](Template)
-
-### Html and PDF output
-
-* Currently no doc [create the page](Html-PDF-Output)
+* Available [here](Report)
