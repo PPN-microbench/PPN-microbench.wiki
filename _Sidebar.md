@@ -10,10 +10,7 @@
     * [Core-to-core Latency](Core-to-core-Latency)
     * [Bandwith](Bandwith)
     * [Matrix Operations](Matrix)
-  * Report
-    * [Main](Python-main)
-    * [Template](Template)
-    * [Html and PDF Output](Html-PDF-Output)
+  * [Report](Report)
 * [Progress Meeting Notes](Progress-Meeting-Notes)
   * [Wednesday 20 November 2024](Nov-20-2024)
   * [Sunday 5 January 2025](Jan-5-2025)
