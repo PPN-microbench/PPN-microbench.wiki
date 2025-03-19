@@ -1,6 +1,6 @@
 # Python Main
 
-The main functioning of report generation is based on calling different templates when we saw the presence of the benchmark's name in JSON reading.
+The main functioning of report generation is based on calling different templates (see [Templates](Template) page for more) when we saw the presence of the benchmark's name in JSON reading.
 
 ## JSON Reading
 
