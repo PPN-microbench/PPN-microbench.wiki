@@ -28,11 +28,11 @@ double ns_per_it = elapsed / ((double)iterations * 16.0); // Average latency per
 
 ## How to use
 This command compile, execute and generates the report associated with this benchmark.
-```cpp
+```bash
 ./run --cache-latency
 ``` 
 You'll find the report in this file :
-```cpp
+```bash
 report/out/report.pdf
 ``` 
 ## Technical Notes
