@@ -42,15 +42,15 @@ report/out/report.pdf
 - Includes automatic iteration scaling for consistent measurement duration
 
 ## Result
-### Example
-![image](https://github.com/user-attachments/assets/e60d645c-6108-45f8-99be-0e9befb83a82)
-### Result
+### Example output
+![image](https://github.com/user-attachments/assets/a7328697-307c-444a-abc9-6f83faa69fb3)
+### Plot features
 The output is presented as a scatter plot with:
 - **X-axis**: Tested buffer size (in KiB, log₂ scale)
 - **Y-axis**: Measured latency (in nanoseconds, log₁₀ scale)
 - **Error bands**: Measurement uncertainty (±1 standard deviation)
 - **Vertical lines**: Theoretical cache sizes (extracted from `/proc/cpuinfo`)
-### Result interpretation
+### Interpretation guide
 - **Latency jumps:** Indicate transitions between cache levels (e.g., L1→L2)
 - **Plateaus:** Represent stable access latency for specific cache levels
 - **Wide error bands:** May reveal branch prediction or CPU scheduling artifacts
