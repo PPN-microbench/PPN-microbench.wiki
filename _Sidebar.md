@@ -9,7 +9,7 @@
     * [Cache Latency](Cache-Latency)
     * [Core-to-core Latency](Core-to-core-Latency)
     * [Bandwith](Bandwith)
-    * [Matrix Operations](Matrix)
+    * [Matrix Multiplication](Matrix-Multiplication)
   * [Report](Report)
 * [Progress Meeting Notes](Progress-Meeting-Notes)
   * [Wednesday 20 November 2024](Nov-20-2024)
