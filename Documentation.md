@@ -34,7 +34,7 @@ Measurement of FMA operations to test the maximum charge of a CPU
 ### Matrix multiplication
 
 Measurements of matrix multiplications
-* Currently no doc [create the page](Matrix-multiplication)
+* Available [here](Matrix-Multiplication)
 
 ### Ops
 
