@@ -5,7 +5,7 @@
     * [JSON](JSON)
   * Benchmarks
     * [CPU Frequency](CPU-Frequency)
-    * [Load Test](Load-Test)
+    * [Load test](Load-test)
     * [Ops](Ops)
     * [Cache Latency](Cache-Latency)
     * [Core-to-core Latency](Core-to-core-Latency)
