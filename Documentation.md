@@ -12,29 +12,29 @@ The main file to call and structure all benchmarks
 ### JSON
 
 The JSON output format of our benchmarks
-* Available [here](JSON)
+* Available ✅ [here](JSON)
 
 ### Report
 
 How works the report generation
-* Available [here](Report)
+* Available ✅ [here](Report)
 
 ## Benchmarks
 
 ### CPU Frequency
 
 Measurements of the CPU speed on each cores.
-* Available [here](CPU-Frequency)
+* Available ✅ [here](CPU-Frequency)
 
 ### Load test
 
 Measurement of FMA operations to test the maximum charge of a CPU
-* Available [here](Load-test)
+* Available ✅ [here](Load-test)
 
 ### Matrix multiplication
 
 Measurements of matrix multiplications
-* Available [here](Matrix-Multiplication)
+* Available ✅ [here](Matrix-Multiplication)
 
 ### Ops
 
@@ -44,12 +44,12 @@ To measure the ammout of floating point operations per second
 ### Core-to-core Latency
 
 Mapping of the latency between all CPU cores
-* Available [here](Core-to-core-Latency)
+* Available ✅ [here](Core-to-core-Latency)
 
 ### Cache Latency
 
 To measure the latency of all caches
-* Available[here](Cache-Latency)
+* Available ✅ [here](Cache-Latency)
 
 ### Bandwith / STREAM
 
