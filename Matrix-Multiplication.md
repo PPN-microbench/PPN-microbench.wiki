@@ -45,13 +45,13 @@ report/out/report.pdf
 
 ## Results
 ### Example output
-![image](https://github.com/user-attachments/assets/ec3a5a71-fe57-4457-98ed-56780e26236f)
+![image](https://github.com/user-attachments/assets/e094cf8e-4a19-4ce0-823a-1093494f8555)
 ### Performance metrics
-![image](https://github.com/user-attachments/assets/3bc87b9d-2ac9-4113-9b5c-e954ffe6a111)
+![image](https://github.com/user-attachments/assets/95d9e279-93c8-4acc-b460-f680be7733ae)
 ### Plot features
 - **Blue Line**: Measured GFLOPS per matrix size
-- **Red Dashed**: Experimental RMax (47.28 GFLOPS)
-- **Orange Dashed**: Theoretical Rpeak (72.00 GFLOPS)
+- **Red Dashed**: Experimental RMax (135.63 GFLOPS)
+- **Orange Dashed**: Theoretical Rpeak (144.00 GFLOPS)
 - **Blue Band**: GFLOPS measurement standart deviation
 
 ### Interpretation guide 
