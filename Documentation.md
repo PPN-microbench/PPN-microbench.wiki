@@ -7,7 +7,7 @@ Here's the list of available documentation !
 ### Driver
 
 The main file to call and structure all benchmarks
-* Currently no doc [create the page](Driver)
+* Available ✅ [here](Driver)
 
 ### JSON
 
@@ -39,7 +39,7 @@ Measurements of matrix multiplications
 ### Ops
 
 To measure the ammout of floating point operations per second
-* Currently no doc [create the page](Ops)
+* Available ✅ [here](Ops)
 
 ### Core-to-core Latency
 
@@ -59,4 +59,4 @@ To measure the bandwith
 ### Bandwith CPU <=> GPU
 
 Measurement of the bandwith between CPU and GPU
-* Currently no doc [create the page](Bandwith-GPU)
+* Available ✅ [here](Bandwith-GPU)
