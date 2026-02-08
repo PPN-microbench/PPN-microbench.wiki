@@ -22,7 +22,7 @@ This function is used to pin the thread that we are currently using (because thi
 
 Used to execute this benchmark, this function loops on every threads to call it with `pinThread` function and send and receive information to another thread. When this work is done, this benchmark switch to this other thread to send and receive information (and during this second thread work, we measure the elapsed time). 
 
-This measurement is divided by 2 (because of send AND recieve) and also by the number of iterations of send / receive. To ensure a good result, this measurement is repeated 10 times and we only keep the shortest time.
+This measurement is divided by 2 (because of send AND recieve) and also by the number of iterations of send / receive. To ensure a good result, this measurement is repeated 7 times and we only keep the shortest time.
 
 ### getJson()
 
